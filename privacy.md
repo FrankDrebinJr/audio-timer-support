@@ -12,7 +12,7 @@ This policy covers the Audio Timer app for iPhone, this website and any support 
 
 ## Who is responsible
 
-Audio Timer is made by [YOUR FULL NAME], an independent developer in the United Kingdom. I am the "data controller", which means I am responsible for any personal data described here.
+Audio Timer is made by Luke Donohue, an independent developer in the United Kingdom. I am the "data controller", which means I am responsible for any personal data described here.
 
 Email: [ld_apps@proton.me](mailto:ld_apps@proton.me)
 
