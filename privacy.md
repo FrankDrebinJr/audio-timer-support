@@ -2,23 +2,23 @@
 title: Privacy policy
 ---
 
-# Audio Timer privacy policy
+# Taper: Audio Timer privacy policy
 
 Last updated: 28 December 2026
 
-**The Audio Timer app does not collect any personal data.** It has no accounts, ads, analytics or tracking. Your audio files stay where you keep them.
+**Taper: Audio Timer ("Taper") does not collect any personal data.** It has no accounts, ads, analytics or tracking. Your audio files stay where you keep them.
 
-This policy covers the Audio Timer app for iPhone, this website and any support emails you send.
+This policy covers the Taper app for iPhone, this website and any support emails you send.
 
 ## Who is responsible
 
-Audio Timer is made by Luke Donohue, an independent developer in the United Kingdom. I am the "data controller", which means I am responsible for any personal data described here.
+Taper is made by Luke Donohue, an independent developer in the United Kingdom. I am the "data controller", which means I am responsible for any personal data described here.
 
 Email: [ld_apps@proton.me](mailto:ld_apps@proton.me)
 
 ## What stays on your iPhone
 
-Audio Timer plays its built-in sample track or an audio file you choose, then stops when your timer ends. To do that, it handles the following on your device only:
+Taper plays its built-in sample track or an audio file you choose, then stops when your timer ends. To do that, it handles the following on your device only:
 
 - **A link to your chosen file.** The app remembers where the file is so it can play it again. It does not copy, change or upload the file.
 - **Your file's name and playback details.** iOS may show these on your Lock Screen, in Control Center and in the Dynamic Island while audio plays.
@@ -56,7 +56,7 @@ This website is hosted by GitHub Pages. GitHub records visitors' IP addresses fo
 
 ## Deleting your data
 
-Delete Audio Timer from your iPhone to remove everything the app has saved. Your original audio files are not affected. Copies in an existing iPhone backup last until that backup is replaced or deleted.
+Delete Taper from your iPhone to remove everything the app has saved. Your original audio files are not affected. Copies in an existing iPhone backup last until that backup is replaced or deleted.
 
 To have your support emails deleted, email me and ask.
 
@@ -81,10 +81,10 @@ You can also complain to the UK's data protection regulator, the Information Com
 
 ## Children
 
-The Audio Timer app does not collect personal data from anyone, including children.
+The Taper app does not collect personal data from anyone, including children.
 
 ## Changes to this policy
 
 If the way I handle data changes, I will update this page and the date at the top before the change takes effect.
 
-[Back to Audio Timer support](./)
+[Back to Taper support](./)

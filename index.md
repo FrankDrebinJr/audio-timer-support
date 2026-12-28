@@ -2,9 +2,9 @@
 title: Support
 ---
 
-# Audio Timer support
+# Taper: Audio Timer support
 
-Audio Timer plays your own audio for exactly as long as you want, then fades out and stops.
+Taper: Audio Timer ("Taper") plays your own audio for exactly as long as you want, then fades out and stops.
 
 ## Contact
 
@@ -21,12 +21,12 @@ Please don't send the audio file itself unless I ask for it.
 
 ## Getting started
 
-1. Open Audio Timer. The sample track is ready to play the first time you use the app.
+1. Open Taper. The sample track is ready to play the first time you use the app.
 2. To use your own audio, tap **Change**, then **Choose a file**.
 3. Pick a timer length.
 4. Press play. The audio fades out as the timer reaches zero.
 
-Audio Timer needs an iPhone running iOS 27 or later.
+Taper needs an iPhone running iOS 27 or later.
 
 ## Common questions
 
@@ -36,7 +36,7 @@ Most common formats work, including MP3, M4A and WAV. The file needs to be avail
 
 ### Can I use Apple Music or Spotify?
 
-No. Audio Timer plays audio files you have saved. It cannot play songs from streaming services, including songs downloaded inside their apps.
+No. Taper plays audio files you have saved. It cannot play songs from streaming services, including songs downloaded inside their apps.
 
 ### What if my audio is shorter than the timer?
 
@@ -52,7 +52,7 @@ It pauses when you take a call or when your headphones disconnect. The timer pau
 
 ### Why can't the app open my file any more?
 
-The file may have been deleted, moved or not downloaded from iCloud. Check that it opens in the Files app, then choose it again in Audio Timer.
+The file may have been deleted, moved or not downloaded from iCloud. Check that it opens in the Files app, then choose it again in Taper.
 
 ### I can't hear anything. What should I check?
 
